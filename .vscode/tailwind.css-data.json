@@ -1,0 +1,33 @@
+{
+    "version": 1.1,
+    "atDirectives": [
+        {
+            "name": "@theme",
+            "description": "Tailwind v4 theme configuration block."
+        },
+        {
+            "name": "@apply",
+            "description": "Tailwind CSS @apply directive — applies utility classes inline."
+        },
+        {
+            "name": "@layer",
+            "description": "Tailwind CSS @layer directive — adds styles to a cascade layer."
+        },
+        {
+            "name": "@config",
+            "description": "Tailwind v4 config import directive."
+        },
+        {
+            "name": "@source",
+            "description": "Tailwind v4 source path directive."
+        },
+        {
+            "name": "@utility",
+            "description": "Tailwind v4 custom utility directive."
+        },
+        {
+            "name": "@variant",
+            "description": "Tailwind v4 custom variant directive."
+        }
+    ]
+}
